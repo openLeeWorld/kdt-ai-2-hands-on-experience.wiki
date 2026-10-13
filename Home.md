@@ -1,1 +1,6 @@
-Welcome to the kdt-ai-2-hands-on-experience wiki!
+# 📖 프로젝트 위키 (Project Wiki)
+
+이 위키는 프로젝트의 상세 사양과 개발 지식을 공유하기 위해 운영됩니다.
+
+### 0. 🚀 프로젝트 기획 문서
+* [기획 문서](Wiki_Planning)
